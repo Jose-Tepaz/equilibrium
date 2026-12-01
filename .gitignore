@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Variables de entorno: nunca se suben al repo (usar .env.example como plantilla)
+.env
+.env*.local
+
+.DS_Store
+.vercel
