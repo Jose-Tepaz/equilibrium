@@ -36,3 +36,5 @@ public/asets, public/fonts          imágenes y fuentes
 ```
 
 El navegador nunca habla directo con Airtable: todo pasa por `/api`, así que el token no se expone.
+
+Documentación completa (flujo, API, modelo de datos, despliegue, seguridad): [`docs/DOCUMENTACION.md`](docs/DOCUMENTACION.md).
